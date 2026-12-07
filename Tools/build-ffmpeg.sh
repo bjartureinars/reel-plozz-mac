@@ -40,7 +40,7 @@ OPTIONS=(
 root="$(xcrun --sdk macosx --show-sdk-path)"
 for arch in arm64 x86_64; do
     work="$VENDOR/ffmpeg-$VERSION-build/$arch"
-    flags="-target $arch-apple-macos15.0 -isysroot $root"
+    flags="-target $arch-apple-macos14.0 -isysroot $root"
     mkdir -p "$work"; cd "$work"
     "$SOURCE/configure" --prefix="$OUT/$arch" --arch="$arch" --target-os=darwin --enable-cross-compile \
         --cc="$(xcrun --sdk macosx --find clang)" --sysroot="$root" \

@@ -3,7 +3,7 @@
 A Mac app for [Reel](https://github.com/bjartureinars/reel) in the style of
 [Plozz](https://github.com/brandomoore/Plozz): Plozz's dark, backdrop-led look on Reel's engine.
 
-- **Runs on any Mac with macOS 15 or later, Apple silicon or Intel** (one universal app).
+- **Runs on any Mac with macOS 14 Sonoma or later, Apple silicon or Intel** (one universal app).
 - **Streams straight from Google Drive.** Sign in with Google, the same account Reel Server uploads to.
   The home network and Reel Server aren't needed while watching, so it works anywhere with an internet connection.
 - **Your Reel channels, live.** Reel Server puts the schedule in Google Drive. Live TV shows the picture with
